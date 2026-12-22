@@ -43,7 +43,9 @@ Projetos inspirados em sistemas reais de chão de fábrica, reescritos do zero e
 
 | Projeto | O que mostra | Stack de testes |
 |---|---|---|
-| [controle-quimicos](https://github.com/VitraSan/portfolio-qa/tree/main/projetos/controle-quimicos) | Requisição de químicos com FEFO, validade e fechamento automático. Plano de testes, casos de teste e 3 bugs documentados | JUnit, REST Assured, Playwright, GitHub Actions |
+| [controle-quimicos](https://github.com/VitraSan/portfolio-qa/tree/main/projetos/controle-quimicos) | Requisição de químicos com FEFO, validade e fechamento automático. Plano de testes, casos de teste e 5 bugs documentados | JUnit, REST Assured, Playwright, GitHub Actions |
+| [teste-de-carga](https://github.com/VitraSan/portfolio-qa/tree/main/projetos/teste-de-carga) | Achou 2 defeitos que os testes funcionais não viam; depois da correção, a lista foi de 1.116 ms para 13 ms | Gatling, GitHub Actions |
+| [caca-ao-bug](https://github.com/VitraSan/portfolio-qa/tree/main/projetos/caca-ao-bug) | Jogo com 12 versões defeituosas do mesmo sistema, e um juiz que mede quantas os seus casos de teste pegam | JUnit, REST Assured, Playwright, GitHub Actions |
 | [monitor-integracao](https://github.com/VitraSan/portfolio-qa/tree/main/projetos/monitor-integracao) | API de integração MES → ERP com contrato OpenAPI, testes de contrato e coleção Postman | JUnit, REST Assured, JSON Schema, Postman/Newman, GitHub Actions |
 | [etiquetas-vin-bdd](https://github.com/VitraSan/portfolio-qa/tree/main/projetos/etiquetas-vin-bdd) | 55 cenários BDD em Gherkin (português) rodando nas camadas de domínio e API, com matriz de rastreabilidade | Cucumber-JVM, REST Assured, GitHub Actions |
 | [Documentação de QA](https://github.com/VitraSan/portfolio-qa/tree/main/docs/qa) | Catálogo de 19 casos de borda, modelo de bug report e plano de teste | Markdown |
@@ -52,7 +54,7 @@ Projetos inspirados em sistemas reais de chão de fábrica, reescritos do zero e
 
 | Projeto | O que mostra | Stack |
 |---|---|---|
-| [rastreador](https://github.com/VitraSan/portfolio-dev/tree/main/apps/rastreador) | Rastreamento da produção ao vivo, com atraso e gargalo; trata evento repetido, fora de ordem e inválido | Java, Spring Boot, Kafka, PostgreSQL, Docker |
+| [rastreador](https://github.com/VitraSan/portfolio-dev/tree/main/apps/rastreador) | Rastreamento da produção ao vivo, com atraso e gargalo; trata evento repetido, fora de ordem e inválido; login com perfis e auditoria | Java, Spring Boot, Spring Security, Kafka, PostgreSQL, Docker |
 | [painel-saude](https://github.com/VitraSan/portfolio-dev/tree/main/apps/painel-saude) | Monitor de serviços com alarme e restart com confirmação | Java, Spring Boot, Playwright |
 | [ocr-poka-yoke](https://github.com/VitraSan/portfolio-dev/tree/main/apps/ocr-poka-yoke) | Conferência de etiqueta por OCR, sem internet | Java, Spring Boot, Tesseract |
 | [perf-consulta](https://github.com/VitraSan/portfolio-dev/tree/main/estudos/perf-consulta) | Estudo de otimização de consulta com benchmark reproduzível | Java, SQL, SQLite |
