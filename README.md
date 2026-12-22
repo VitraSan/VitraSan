@@ -52,6 +52,7 @@ Projetos inspirados em sistemas reais de chão de fábrica, reescritos do zero e
 
 | Projeto | O que mostra | Stack |
 |---|---|---|
+| [rastreador](https://github.com/VitraSan/portfolio-dev/tree/main/apps/rastreador) | Rastreamento da produção ao vivo, com atraso e gargalo; trata evento repetido, fora de ordem e inválido | Java, Spring Boot, Kafka, PostgreSQL, Docker |
 | [painel-saude](https://github.com/VitraSan/portfolio-dev/tree/main/apps/painel-saude) | Monitor de serviços com alarme e restart com confirmação | Java, Spring Boot, Playwright |
 | [ocr-poka-yoke](https://github.com/VitraSan/portfolio-dev/tree/main/apps/ocr-poka-yoke) | Conferência de etiqueta por OCR, sem internet | Java, Spring Boot, Tesseract |
 | [perf-consulta](https://github.com/VitraSan/portfolio-dev/tree/main/estudos/perf-consulta) | Estudo de otimização de consulta com benchmark reproduzível | Java, SQL, SQLite |
