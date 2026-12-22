@@ -35,15 +35,27 @@ Estou consolidando minha carreira em Qualidade de Software, com foco em testes f
 - *Automação de infraestrutura com IA:* por iniciativa própria, implementei um agente de IA no servidor para automatizar tratativas recorrentes, como religamento de portas e reinício de serviços que geram lentidão.
 - *Modernização:* participo da análise e da proposta de migração dos sistemas ColdFusion para uma arquitetura em nuvem (AWS).
 
-## Projetos de portfólio (QA)
+## Portfólio
 
-Projetos inspirados em sistemas reais de chão de fábrica, reescritos do zero com dados fictícios para demonstrar a parte de testes.
+Projetos inspirados em sistemas reais de chão de fábrica, reescritos do zero com dados fictícios.
+
+### QA: [portfolio-qa](https://github.com/VitraSan/portfolio-qa)
 
 | Projeto | O que mostra | Stack de testes |
 |---|---|---|
-| [controle-quimicos-qa](https://github.com/VitraSan/controle-quimicos-qa) | Requisição de químicos com FEFO, validade e fechamento automático. Plano de testes, casos de teste e 2 bugs documentados | Jest, Supertest, Playwright, GitHub Actions |
-| [monitor-integracao-qa](https://github.com/VitraSan/monitor-integracao-qa) | API de integração MES → ERP com contrato OpenAPI, testes de contrato e coleção Postman | Jest + Ajv, Postman/Newman, GitHub Actions |
-| [etiquetas-vin-bdd](https://github.com/VitraSan/etiquetas-vin-bdd) | 55 cenários BDD em Gherkin (português) rodando nas camadas de domínio e API, com matriz de rastreabilidade | Cucumber, Supertest, GitHub Actions |
+| [controle-quimicos](https://github.com/VitraSan/portfolio-qa/tree/main/projetos/controle-quimicos) | Requisição de químicos com FEFO, validade e fechamento automático. Plano de testes, casos de teste e 2 bugs documentados | Jest, Supertest, Playwright, GitHub Actions |
+| [monitor-integracao](https://github.com/VitraSan/portfolio-qa/tree/main/projetos/monitor-integracao) | API de integração MES → ERP com contrato OpenAPI, testes de contrato e coleção Postman | Jest + Ajv, Postman/Newman, GitHub Actions |
+| [etiquetas-vin-bdd](https://github.com/VitraSan/portfolio-qa/tree/main/projetos/etiquetas-vin-bdd) | 55 cenários BDD em Gherkin (português) rodando nas camadas de domínio e API, com matriz de rastreabilidade | Cucumber, Supertest, GitHub Actions |
+| [Documentação de QA](https://github.com/VitraSan/portfolio-qa/tree/main/docs/qa) | Catálogo de 18 casos de borda, modelo de bug report e plano de teste | Markdown |
+
+### Dev: [portfolio-dev](https://github.com/VitraSan/portfolio-dev)
+
+| Projeto | O que mostra | Stack |
+|---|---|---|
+| [painel-saude](https://github.com/VitraSan/portfolio-dev/tree/main/apps/painel-saude) | Monitor de serviços com alarme e restart com confirmação | Node.js, TypeScript, Playwright |
+| [ocr-poka-yoke](https://github.com/VitraSan/portfolio-dev/tree/main/apps/ocr-poka-yoke) | Conferência de etiqueta por OCR no navegador, sem internet | JavaScript, Tesseract.js |
+| [perf-consulta](https://github.com/VitraSan/portfolio-dev/tree/main/estudos/perf-consulta) | Estudo de otimização de consulta com benchmark reproduzível | SQL, SQLite |
+| [sequencia](https://github.com/VitraSan/portfolio-dev/tree/main/packages/sequencia) | Detector de falha de sequência e etiquetas ZPL com Code 128 | TypeScript |
 
 ## Tecnologias
 
