@@ -37,35 +37,35 @@ Estou consolidando minha carreira em Qualidade de Software, com foco em testes f
 
 ## Portfólio
 
-Projetos inspirados em sistemas reais de chão de fábrica, reescritos do zero com dados fictícios.
+Projetos inspirados em sistemas reais de chão de fábrica, reescritos do zero em Java, com dados fictícios.
 
 ### QA: [portfolio-qa](https://github.com/VitraSan/portfolio-qa)
 
 | Projeto | O que mostra | Stack de testes |
 |---|---|---|
-| [controle-quimicos](https://github.com/VitraSan/portfolio-qa/tree/main/projetos/controle-quimicos) | Requisição de químicos com FEFO, validade e fechamento automático. Plano de testes, casos de teste e 2 bugs documentados | Jest, Supertest, Playwright, GitHub Actions |
-| [monitor-integracao](https://github.com/VitraSan/portfolio-qa/tree/main/projetos/monitor-integracao) | API de integração MES → ERP com contrato OpenAPI, testes de contrato e coleção Postman | Jest + Ajv, Postman/Newman, GitHub Actions |
-| [etiquetas-vin-bdd](https://github.com/VitraSan/portfolio-qa/tree/main/projetos/etiquetas-vin-bdd) | 55 cenários BDD em Gherkin (português) rodando nas camadas de domínio e API, com matriz de rastreabilidade | Cucumber, Supertest, GitHub Actions |
-| [Documentação de QA](https://github.com/VitraSan/portfolio-qa/tree/main/docs/qa) | Catálogo de 18 casos de borda, modelo de bug report e plano de teste | Markdown |
+| [controle-quimicos](https://github.com/VitraSan/portfolio-qa/tree/main/projetos/controle-quimicos) | Requisição de químicos com FEFO, validade e fechamento automático. Plano de testes, casos de teste e 3 bugs documentados | JUnit, REST Assured, Playwright, GitHub Actions |
+| [monitor-integracao](https://github.com/VitraSan/portfolio-qa/tree/main/projetos/monitor-integracao) | API de integração MES → ERP com contrato OpenAPI, testes de contrato e coleção Postman | JUnit, REST Assured, JSON Schema, Postman/Newman, GitHub Actions |
+| [etiquetas-vin-bdd](https://github.com/VitraSan/portfolio-qa/tree/main/projetos/etiquetas-vin-bdd) | 55 cenários BDD em Gherkin (português) rodando nas camadas de domínio e API, com matriz de rastreabilidade | Cucumber-JVM, REST Assured, GitHub Actions |
+| [Documentação de QA](https://github.com/VitraSan/portfolio-qa/tree/main/docs/qa) | Catálogo de 19 casos de borda, modelo de bug report e plano de teste | Markdown |
 
 ### Dev: [portfolio-dev](https://github.com/VitraSan/portfolio-dev)
 
 | Projeto | O que mostra | Stack |
 |---|---|---|
-| [painel-saude](https://github.com/VitraSan/portfolio-dev/tree/main/apps/painel-saude) | Monitor de serviços com alarme e restart com confirmação | Node.js, TypeScript, Playwright |
-| [ocr-poka-yoke](https://github.com/VitraSan/portfolio-dev/tree/main/apps/ocr-poka-yoke) | Conferência de etiqueta por OCR no navegador, sem internet | JavaScript, Tesseract.js |
-| [perf-consulta](https://github.com/VitraSan/portfolio-dev/tree/main/estudos/perf-consulta) | Estudo de otimização de consulta com benchmark reproduzível | SQL, SQLite |
-| [sequencia](https://github.com/VitraSan/portfolio-dev/tree/main/packages/sequencia) | Detector de falha de sequência e etiquetas ZPL com Code 128 | TypeScript |
+| [painel-saude](https://github.com/VitraSan/portfolio-dev/tree/main/apps/painel-saude) | Monitor de serviços com alarme e restart com confirmação | Java, Spring Boot, Playwright |
+| [ocr-poka-yoke](https://github.com/VitraSan/portfolio-dev/tree/main/apps/ocr-poka-yoke) | Conferência de etiqueta por OCR, sem internet | Java, Spring Boot, Tesseract |
+| [perf-consulta](https://github.com/VitraSan/portfolio-dev/tree/main/estudos/perf-consulta) | Estudo de otimização de consulta com benchmark reproduzível | Java, SQL, SQLite |
+| [sequencia](https://github.com/VitraSan/portfolio-dev/tree/main/packages/sequencia) | Detector de falha de sequência e etiquetas ZPL com Code 128 | Java |
 
 ## Tecnologias
 
 | Área | Ferramentas |
 |---|---|
 | Banco de dados | Oracle (SQL e PL/SQL), SQL Server |
-| Desenvolvimento | ColdFusion (CFML), JavaScript, HTML, CSS, Bootstrap, Java (integração) |
+| Desenvolvimento | ColdFusion (CFML), JavaScript, HTML, CSS, Bootstrap, Java (integração; Spring Boot nos projetos pessoais) |
 | ERP e indústria | Protheus/TOTVS, MES |
 | Dados | Power BI (conexão com Oracle) |
-| Testes | Jest, Supertest, Playwright, Cucumber (BDD/Gherkin), Postman/Newman, OpenAPI |
+| Testes | JUnit, REST Assured, Playwright, Cucumber (BDD/Gherkin), Postman/Newman, OpenAPI |
 | Processo | Git (branches e code review), Jira, Scrum |
 | CI/CD | GitHub Actions |
 
